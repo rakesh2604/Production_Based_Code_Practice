@@ -1,0 +1,26 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "chai with code backend playlist practice project",
+  "keywords": [
+    "javascript",
+    "backend",
+    "Chai"
+  ],
+  "license": "ISC",
+  "author": "Rakesh Kumar",
+  "type": "module",
+  "main": "nodemon src/index.js",
+  "scripts": {
+    "dev": "nodemon -r dotenv/config --experimental-json-modules src/index.js"
+  },
+  "dependencies": {
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "mongoose": "^9.1.5",
+    "nodemon": "^3.1.11",
+    "prettier": "^3.8.1"
+  }
+}
