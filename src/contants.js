@@ -1,1 +1,1 @@
-export const DB_Name = 'VideoTubeProjectDB';
+export const DB_Name = "VideoTubeProjectDB";

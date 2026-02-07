@@ -12,14 +12,17 @@
   "type": "module",
   "main": "nodemon src/index.js",
   "scripts": {
-    "dev": "nodemon -r dotenv/config --experimental-json-modules src/index.js"
+    "dev": "nodemon -r dotenv/config --experimental-json-modules src/index.js",
+    "format": "prettier --write ."
   },
   "dependencies": {
     "cookie-parser": "^1.4.7",
     "cors": "^2.8.6",
     "dotenv": "^17.2.3",
     "express": "^5.2.1",
-    "mongoose": "^9.1.5",
+    "mongoose": "^9.1.5"
+  },
+  "devDependencies": {
     "nodemon": "^3.1.11",
     "prettier": "^3.8.1"
   }
